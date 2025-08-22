@@ -1,0 +1,60 @@
+body{
+    background-color: white;
+}
+.login_inner{
+    background-color: white;
+    padding: 30%;
+}
+.login_inner1{
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.login_inner_row1{
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid black;
+}
+.login_inner_row1 label{
+    font-size: 1.4rem;
+    width: 100%;
+    padding-bottom: 10px;
+}
+.login_inner_row1 button{
+    justify-content: right;
+    border: none;
+}
+.login_inner_row1 button:hover{
+    background-color: gray;
+}
+.login_inner_row2, .login_inner_row3{
+    display: flex;
+    flex-direction: column;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+.login_inner_row4{
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+.login_inner_row5{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 5px;
+    padding-bottom: 1px solid gray;
+
+}
+.login_inner_row5 button{
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    background-color: orange;
+    color: white;
+    font-size: 1.4rem;
+}
+.login_inner_row5 button:hover{
+    background-color: rgb(222, 92, 17);
+}
